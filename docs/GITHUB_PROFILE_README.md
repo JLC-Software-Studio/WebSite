@@ -1,6 +1,6 @@
 <div align="center">
 
-# JLC DevLab
+# JLC Software Studio
 
 ### Software Engineering · Cybersecurity · Digital Forensics
 
@@ -8,7 +8,7 @@
 
 *Building reliable software, practical solutions and security-focused projects.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-JLC--DevLab-172C42?style=for-the-badge&logo=github)](https://github.com/JLC-DevLab)
+[![GitHub](https://img.shields.io/badge/GitHub-JLC--Software--Studio-172C42?style=for-the-badge&logo=github)](https://github.com/JLC-Software-Studio)
 
 </div>
 
@@ -24,9 +24,9 @@ Software engineer focused on designing reliable solutions, improving existing sy
 
 | Proyecto | Descripción / Description |
 | --- | --- |
-| [KRONOS V2.0](https://github.com/JLC-DevLab/KRONOS-V2.0) | Laboratorio y herramientas para análisis forense digital |
-| [BurgerWebApp](https://github.com/JLC-DevLab/BurgerWebApp) | Experiencia web y prototipo de gestión de pedidos |
-| [FoodOnTheGo](https://github.com/JLC-DevLab/FoodOnTheGo.github.io) | Proyecto de fin de grado: aplicación para pedir comida a domicilio. El código original aún no está publicado |
+| [KRONOS V2.0](https://github.com/JLC-Software-Studio/KRONOS-V2.0) | Laboratorio y herramientas para análisis forense digital |
+| [BurgerWebApp](https://github.com/JLC-Software-Studio/BurgerWebApp) | Experiencia web y prototipo de gestión de pedidos |
+| [FoodOnTheGo](https://github.com/JLC-Software-Studio/FoodOnTheGo.github.io) | Proyecto de fin de grado: aplicación para pedir comida a domicilio. El código original aún no está publicado |
 | [System-Cars](https://github.com/JLC-DevLab/System-Cars) | Ejercicio académico de gestión de ventas de vehículos |
 
 > **En desarrollo:** FaroVoyager y CocheClaro. Ambos repositorios se mantienen privados mientras continúan sus revisiones y decisiones de publicación.
@@ -40,4 +40,4 @@ Software engineer focused on designing reliable solutions, improving existing sy
 
 ---
 
-<div align="center"><sub>JLC DevLab · Software Engineering & Cybersecurity</sub></div>
+<div align="center"><sub>JLC Software Studio · Software Engineering & Cybersecurity</sub></div>
