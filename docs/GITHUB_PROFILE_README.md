@@ -26,7 +26,7 @@ Software engineer focused on designing reliable solutions, improving existing sy
 | --- | --- |
 | [KRONOS V2.0](https://github.com/JLC-Software-Studio/KRONOS-V2.0) | Laboratorio y herramientas para análisis forense digital |
 | [BurgerWebApp](https://github.com/JLC-Software-Studio/BurgerWebApp) | Experiencia web y prototipo de gestión de pedidos |
-| [FoodOnTheGo](https://github.com/JLC-Software-Studio/FoodOnTheGo.github.io) | Proyecto de fin de grado: aplicación para pedir comida a domicilio. El código original aún no está publicado |
+| [FoodOnTheGo](https://github.com/JLC-Software-Studio/FoodOnTheGo) | Proyecto de fin de grado: aplicación para pedir comida a domicilio. Código Android publicado, sin claves ni datos reales. |
 | [System-Cars](https://github.com/JLC-DevLab/System-Cars) | Ejercicio académico de gestión de ventas de vehículos |
 
 > **En desarrollo:** FaroVoyager y CocheClaro. Ambos repositorios se mantienen privados mientras continúan sus revisiones y decisiones de publicación.

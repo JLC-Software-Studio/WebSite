@@ -8,13 +8,13 @@ Catálogo de repositorios públicos y referencias técnicas de JLC Software Stud
 | --- | --- | --- |
 | [KRONOS V2.0](https://github.com/JLC-Software-Studio/KRONOS-V2.0) | Escritorio forense: casos, evidencias, SHA-256 e informes; motores avanzados pendientes. | README, guía de validación y Dev Container. |
 | [La Brasa Gamberra](https://github.com/JLC-Software-Studio/BurgerWebApp) | Web Astro para smash burgers con catálogo y prototipo de pedidos. | README y ROADMAP. |
-| [FoodOnTheGo](https://github.com/JLC-Software-Studio/FoodOnTheGo.github.io) | Página auxiliar de eliminación de cuentas; ver sección del proyecto académico Android. | README e index.html. |
+| [FoodOnTheGo](https://github.com/JLC-Software-Studio/FoodOnTheGo) | TFG: aplicación Android de pedidos de comida a domicilio. | Código Java y README. |
 
 ## Proyecto académico Android
 
 | Proyecto | Contenido |
 | --- | --- |
-| [FoodOnTheGo](https://github.com/JLC-Software-Studio/FoodOnTheGo.github.io) | Proyecto de fin de grado: aplicación Android para pedir comida a domicilio. El código Android original **no se ha publicado**; este repositorio contiene una página auxiliar de eliminación de cuentas. |
+| [FoodOnTheGo](https://github.com/JLC-Software-Studio/FoodOnTheGo) | Proyecto de fin de grado: aplicación Android para pedir comida a domicilio. El repositorio contiene el código Android saneado y las instrucciones de compilación. |
 
 ## Ejercicios y datos de ejemplo
 
